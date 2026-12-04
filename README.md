@@ -126,4 +126,5 @@ Cloud services have resource limits. Loading both PyTorch-based models may requi
 
 ## Author
 
-Developed by **Lipika Gowda**.
+Developed by **LIPIKA B M @lipika1406**.
+**B.E. Robotics and Artificial Intelligence, Bangalore Institute of Technology**
