@@ -2,6 +2,8 @@
 
 **AI-Powered Satellite & Aerial Disaster Intelligence Platform**
 
+[🚀 **Live Demo: Open DisasterSense**](https://disastersense-lipika1406.streamlit.app/)
+
 DisasterSense is an experimental Streamlit application that analyses uploaded images for potential flood-, fire-, and smoke-related visual features using pretrained image-classification models.
 
 > **Research prototype:** Model outputs are experimental classification scores. They are not calibrated probabilities, verified disaster alerts, measurements of affected area, or a substitute for official emergency information.
@@ -116,7 +118,9 @@ Model identifiers are included here for reproducibility. Review each model's Hug
 
 ## Deployment
 
-The app can be deployed on [Streamlit Community Cloud](https://share.streamlit.io/) by connecting this GitHub repository and setting the main file path to `app.py`. Install dependencies from `requirements.txt`.
+**Live application:** [https://disastersense-lipika1406.streamlit.app/](https://disastersense-lipika1406.streamlit.app/)
+
+The app is deployed on [Streamlit Community Cloud](https://share.streamlit.io/) by connecting this GitHub repository and setting the main file path to `app.py`. Dependencies are installed from `requirements.txt`.
 
 Cloud services have resource limits. Loading both PyTorch-based models may require more memory than a free hosting instance provides. Test each analysis after deployment and choose an appropriate hosting tier if necessary.
 
@@ -126,5 +130,5 @@ Cloud services have resource limits. Loading both PyTorch-based models may requi
 
 ## Author
 
-Developed by **LIPIKA B M @lipika1406**.
+Developed by **LIPIKA B M | @lipika1406 |**.  
 **B.E. Robotics and Artificial Intelligence, Bangalore Institute of Technology**
